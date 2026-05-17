@@ -1,0 +1,2010 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Top Notch Commercial Repairs | Commercial Repairs in Langley, BC</title>
+<meta name="description" content="Langley-based commercial service partner for retail chains, restaurants, department stores, grocery markets, and property managers. Full-service repair, in-store carpentry, painting, flooring, exterior work, and ongoing maintenance under one-year, multi-year, and on-call contracts. BBB A+ since 2014. Call 604-807-2118." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0f1e3a;
+    --navy-2: #16284a;
+    --slate: #1f2d4a;
+    --teal: #2c8a87;
+    --teal-soft: #d6ebea;
+    --teal-deep: #1f6764;
+    --copper: #c97a3a;
+    --copper-bright: #e0894a;
+    --copper-soft: #f5e2d1;
+    --sand: #f7f4ee;
+    --sand-2: #efeae0;
+    --ink: #1a2238;
+    --ink-soft: #4a5572;
+    --ink-faint: #7a8299;
+    --line: #e3dccd;
+    --white: #ffffff;
+    --shadow-sm: 0 1px 2px rgba(15,30,58,.06), 0 2px 8px rgba(15,30,58,.04);
+    --shadow-md: 0 4px 12px rgba(15,30,58,.08), 0 12px 32px rgba(15,30,58,.06);
+    --shadow-lg: 0 12px 30px rgba(15,30,58,.10), 0 24px 60px rgba(15,30,58,.10);
+    --radius-sm: 12px;
+    --radius-md: 20px;
+    --radius-lg: 28px;
+    --radius-xl: 40px;
+    --font-sans: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --font-display: 'Fraunces', Georgia, serif;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: var(--font-sans);
+    color: var(--ink);
+    background: var(--sand);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+    padding-top: 80px; /* leave space for fixed header */
+  }
+  html { overflow-x: hidden; }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; text-decoration: none; }
+  h1, h2, h3, h4, h5 { font-family: var(--font-display); font-weight: 600; line-height: 1.15; letter-spacing: -0.01em; margin: 0; }
+  p { margin: 0; }
+  ul { margin: 0; padding: 0; list-style: none; }
+
+  .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+  /* ---------- HEADER ---------- */
+  .header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 50;
+    background: rgba(15,30,58,.92);
+    backdrop-filter: saturate(140%) blur(10px);
+    -webkit-backdrop-filter: saturate(140%) blur(10px);
+    border-bottom: 1px solid rgba(255,255,255,.06);
+  }
+  /* When scrolled, header gets a slightly stronger shadow */
+  .header.scrolled {
+    box-shadow: 0 4px 20px rgba(0,0,0,.18);
+    background: rgba(15,30,58,.96);
+  }
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 24px;
+    max-width: 1180px;
+    margin: 0 auto;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .brand img { height: 52px; width: auto; }
+  .nav-links { display: flex; gap: 26px; align-items: center; }
+  .nav-links a {
+    color: #d8e0f0;
+    font-size: 14.5px;
+    font-weight: 500;
+    transition: color .2s ease;
+  }
+  .nav-links a:hover { color: #fff; }
+  .nav-cta {
+    background: var(--copper);
+    color: #fff !important;
+    padding: 10px 18px;
+    border-radius: 999px;
+    font-weight: 600 !important;
+    transition: background .2s ease, transform .2s ease;
+    box-shadow: 0 6px 14px rgba(201,122,58,.35);
+  }
+  .nav-cta:hover { background: var(--copper-bright); transform: translateY(-1px); }
+  .hamburger {
+    display: none;
+    width: 40px; height: 40px;
+    border: 1px solid rgba(255,255,255,.18);
+    border-radius: 10px;
+    background: transparent;
+    color: #fff;
+    cursor: pointer;
+    align-items: center; justify-content: center;
+  }
+  .hamburger svg { width: 22px; height: 22px; }
+
+  /* ---------- HERO ---------- */
+  .hero {
+    position: relative;
+    background: linear-gradient(160deg, var(--navy) 0%, var(--navy-2) 55%, #1c3358 100%);
+    color: #fff;
+    overflow: hidden;
+    border-bottom-left-radius: 48px;
+    border-bottom-right-radius: 48px;
+  }
+  .hero-bg {
+    position: absolute; inset: 0;
+    background-image: url('https://images.unsplash.com/photo-1645651964715-d200ce0939cc?auto=format&fit=crop&w=1800&q=80');
+    background-size: cover;
+    background-position: center;
+    opacity: .14;
+    filter: grayscale(30%) brightness(.7);
+    pointer-events: none;
+  }
+  .hero::before {
+    content: "";
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(900px 500px at 85% -10%, rgba(44,138,135,.30), transparent 60%),
+      radial-gradient(700px 400px at 5% 100%, rgba(201,122,58,.22), transparent 60%),
+      linear-gradient(160deg, rgba(15,30,58,.92), rgba(28,51,88,.88));
+    pointer-events: none;
+  }
+  .hero-inner {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 56px;
+    align-items: center;
+    padding: 88px 24px 140px;
+    max-width: 1180px;
+    margin: 0 auto;
+    z-index: 1;
+  }
+  .hero-eyebrow {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: rgba(255,255,255,.08);
+    border: 1px solid rgba(255,255,255,.14);
+    color: #cfd8ea;
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    backdrop-filter: blur(6px);
+  }
+  .hero-eyebrow .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--copper-bright); box-shadow: 0 0 0 4px rgba(224,137,74,.22); }
+  .hero h1 {
+    font-size: clamp(38px, 5.4vw, 64px);
+    margin: 22px 0 18px;
+    color: #fff;
+  }
+  .hero h1 .accent {
+    color: var(--copper-bright);
+    font-style: italic;
+    padding-right: 0.12em;
+    display: inline-block;
+  }
+  .hero p.lede {
+    font-size: 18px;
+    color: #c8d2e6;
+    max-width: 540px;
+    margin-bottom: 32px;
+  }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 14px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 14px 24px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 15px;
+    border: none;
+    cursor: pointer;
+    transition: transform .2s ease, background .2s ease, box-shadow .2s ease;
+  }
+  .btn-primary {
+    background: var(--copper);
+    color: #fff;
+    box-shadow: 0 10px 22px rgba(201,122,58,.35);
+  }
+  .btn-primary:hover { background: var(--copper-bright); transform: translateY(-2px); box-shadow: 0 16px 28px rgba(201,122,58,.4); }
+  .btn-ghost {
+    background: rgba(255,255,255,.08);
+    border: 1px solid rgba(255,255,255,.18);
+    color: #fff;
+  }
+  .btn-ghost:hover { background: rgba(255,255,255,.14); transform: translateY(-2px); }
+  .btn-dark {
+    background: var(--navy);
+    color: #fff;
+  }
+  .btn-dark:hover { background: var(--slate); transform: translateY(-2px); }
+  .btn-outline {
+    background: transparent;
+    color: var(--navy);
+    border: 1.5px solid var(--navy);
+  }
+  .btn-outline:hover { background: var(--navy); color: #fff; transform: translateY(-2px); }
+
+  /* Hero visual cards */
+  .hero-visual { position: relative; height: 460px; }
+  .hero-card {
+    position: absolute;
+    background: rgba(255,255,255,.06);
+    border: 1px solid rgba(255,255,255,.14);
+    border-radius: var(--radius-md);
+    padding: 18px 20px;
+    backdrop-filter: blur(8px);
+    color: #eaf0ff;
+    box-shadow: var(--shadow-md);
+  }
+  .hero-card.c1 { top: 12px; left: 0; width: 240px; }
+  .hero-card.c2 { top: 175px; right: 0; width: 260px; }
+  .hero-card.c3 { bottom: 0; left: 60px; width: 290px; }
+  .hero-card .label { font-size: 11px; text-transform: uppercase; letter-spacing: .18em; color: #b1c0dd; margin-bottom: 8px; display: flex; align-items: center; gap: 8px; }
+  .hero-card .label .pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--teal); box-shadow: 0 0 0 4px rgba(44,138,135,.25); }
+  .hero-card .stat { font-family: var(--font-display); font-size: 24px; color: #fff; }
+  .hero-card .sub { font-size: 13px; color: #b6c3df; margin-top: 4px; }
+
+  .skyline {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    width: 100%;
+    height: 90px;
+    pointer-events: none;
+    opacity: .42;
+    z-index: 1;
+  }
+
+  /* ---------- TRUST STRIP ---------- */
+  .trust {
+    margin-top: -56px;
+    position: relative;
+    z-index: 2;
+  }
+  .trust-inner {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    padding: 22px 30px;
+    box-shadow: var(--shadow-md);
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    align-items: center;
+  }
+  .trust-item { display: flex; align-items: center; gap: 12px; }
+  .trust-item .ic {
+    width: 38px; height: 38px; border-radius: 12px;
+    background: var(--sand-2);
+    color: var(--navy);
+    display: grid; place-items: center;
+    flex-shrink: 0;
+  }
+  .trust-item .ic svg { width: 18px; height: 18px; }
+  .trust-item .t { font-weight: 600; font-size: 14px; color: var(--ink); }
+  .trust-item .s { font-size: 12.5px; color: var(--ink-soft); }
+
+  /* ---------- SECTION ---------- */
+  section { padding: 110px 0; position: relative; scroll-margin-top: 80px; }
+  [id] { scroll-margin-top: 80px; }
+  .section-eyebrow {
+    display: inline-flex; align-items: center; gap: 10px;
+    text-transform: uppercase;
+    letter-spacing: .2em;
+    font-size: 12px;
+    color: var(--teal);
+    font-weight: 600;
+    margin-bottom: 16px;
+  }
+  .section-eyebrow .bar { width: 26px; height: 1px; background: var(--teal); }
+  .section-title {
+    font-size: clamp(30px, 3.4vw, 44px);
+    margin-bottom: 16px;
+    max-width: 720px;
+  }
+  .section-lede {
+    color: var(--ink-soft);
+    font-size: 17px;
+    max-width: 640px;
+    margin-bottom: 56px;
+  }
+  .center { text-align: center; margin-left: auto; margin-right: auto; }
+
+  /* ---------- SERVICES GRID ---------- */
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+  }
+  .service-card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    display: flex;
+    flex-direction: column;
+    transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+    position: relative;
+  }
+  .service-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); border-color: transparent; }
+  .service-card .card-image {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    background-size: cover;
+    background-position: center;
+    border-top-left-radius: var(--radius-md);
+    border-top-right-radius: var(--radius-md);
+  }
+  .service-card .card-image::after {
+    content: "";
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(15,30,58,0) 40%, rgba(15,30,58,.35) 100%);
+    border-top-left-radius: var(--radius-md);
+    border-top-right-radius: var(--radius-md);
+  }
+  .service-card .card-icon {
+    position: absolute;
+    bottom: -25px;
+    left: 24px;
+    width: 50px; height: 50px;
+    border-radius: 14px;
+    background: #fff;
+    color: var(--teal);
+    display: grid; place-items: center;
+    box-shadow: var(--shadow-md);
+    z-index: 3;
+  }
+  .service-card .card-icon svg { width: 22px; height: 22px; stroke-width: 1.8; }
+  .service-card .card-body { padding: 38px 26px 26px; flex: 1; display: flex; flex-direction: column; }
+  .service-card h3 { font-size: 21px; margin-bottom: 8px; }
+  .service-card p.svc-desc { color: var(--ink-soft); font-size: 14.5px; margin-bottom: 14px; }
+  .service-card ul.svc-list {
+    margin-bottom: 16px;
+  }
+  .service-card ul.svc-list li {
+    font-size: 13.5px;
+    color: var(--ink-soft);
+    padding: 4px 0 4px 22px;
+    position: relative;
+  }
+  .service-card ul.svc-list li::before {
+    content: "";
+    position: absolute;
+    left: 0; top: 12px;
+    width: 12px; height: 2px;
+    background: var(--copper);
+    border-radius: 2px;
+  }
+  .service-card .more {
+    margin-top: auto;
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 20px;
+    border: 1.5px solid var(--navy);
+    background: transparent;
+    color: var(--navy);
+    border-radius: 999px;
+    font-size: 13.5px;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    transition: background .2s ease, color .2s ease, transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+  }
+  .service-card .more:hover {
+    background: var(--copper);
+    color: #fff;
+    border-color: var(--copper);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(201,122,58,.28);
+  }
+  .service-card .more svg { transition: transform .2s ease; }
+  .service-card .more:hover svg { transform: translateX(3px); }
+
+  /* ---------- NOT INCLUDED BANNER ---------- */
+  .not-banner {
+    margin-top: 38px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--teal);
+    border-radius: var(--radius-md);
+    padding: 22px 26px;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 18px;
+    align-items: center;
+  }
+  .not-banner .ic {
+    width: 44px; height: 44px;
+    border-radius: 12px;
+    background: var(--teal-soft);
+    color: var(--teal-deep);
+    display: grid; place-items: center;
+  }
+  .not-banner .ic svg { width: 22px; height: 22px; }
+  .not-banner .t { font-weight: 600; color: var(--ink); font-size: 15px; }
+  .not-banner .s { font-size: 14px; color: var(--ink-soft); }
+
+  /* ---------- INDUSTRIES ---------- */
+  .industries {
+    background: linear-gradient(180deg, var(--sand) 0%, #fbf8f1 100%);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+  .industries-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+  }
+  .industry-card {
+    position: relative;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    aspect-ratio: 4 / 5;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 26px;
+    box-shadow: var(--shadow-md);
+    transition: transform .25s ease, box-shadow .25s ease;
+  }
+  .industry-card::before {
+    content: "";
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(15,30,58,0) 30%, rgba(15,30,58,.78) 100%);
+  }
+  .industry-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+  .industry-card .body { position: relative; z-index: 1; }
+  .industry-card h4 {
+    color: #fff;
+    font-size: 22px;
+    margin-bottom: 6px;
+  }
+  .industry-card p {
+    color: rgba(255,255,255,.85);
+    font-size: 13.5px;
+  }
+  .industry-card .tag {
+    position: absolute;
+    top: 18px; left: 18px;
+    z-index: 1;
+    background: rgba(255,255,255,.16);
+    border: 1px solid rgba(255,255,255,.24);
+    backdrop-filter: blur(8px);
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 11px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+  }
+
+  /* ---------- FEATURED SERVICES (alternating) ---------- */
+  .featured {
+    background: #fff;
+    border-bottom: 1px solid var(--line);
+  }
+  .feat-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+    margin-bottom: 100px;
+  }
+  .feat-row:last-child { margin-bottom: 0; }
+  .feat-row.reverse { direction: rtl; }
+  .feat-row.reverse > * { direction: ltr; }
+  .feat-image {
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    aspect-ratio: 5 / 4;
+    background-size: cover;
+    background-position: center;
+    box-shadow: var(--shadow-lg);
+    position: relative;
+  }
+  .feat-image .badge {
+    position: absolute;
+    bottom: 22px; left: 22px;
+    background: rgba(255,255,255,.94);
+    backdrop-filter: blur(6px);
+    border-radius: 14px;
+    padding: 12px 16px;
+    display: flex; align-items: center; gap: 10px;
+    box-shadow: var(--shadow-md);
+  }
+  .feat-image .badge .ic {
+    width: 38px; height: 38px; border-radius: 10px;
+    background: var(--teal-soft); color: var(--teal-deep);
+    display: grid; place-items: center;
+  }
+  .feat-image .badge .ic svg { width: 18px; height: 18px; }
+  .feat-image .badge .t { font-weight: 600; color: var(--ink); font-size: 13.5px; }
+  .feat-image .badge .s { font-size: 11.5px; color: var(--ink-soft); }
+  .feat-content h3 {
+    font-size: clamp(26px, 2.8vw, 36px);
+    margin-bottom: 14px;
+  }
+  .feat-content > p {
+    color: var(--ink-soft);
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+  .feat-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 22px;
+    margin-bottom: 24px;
+  }
+  .feat-list li {
+    position: relative;
+    padding-left: 26px;
+    font-size: 14.5px;
+    color: var(--ink);
+    line-height: 1.5;
+  }
+  .feat-list li::before {
+    content: "";
+    position: absolute; left: 0; top: 7px;
+    width: 14px; height: 14px;
+    border-radius: 4px;
+    background: var(--teal-soft);
+    border: 1px solid var(--teal);
+  }
+  .feat-list li::after {
+    content: "";
+    position: absolute; left: 4px; top: 10px;
+    width: 6px; height: 3px;
+    border-left: 2px solid var(--teal-deep);
+    border-bottom: 2px solid var(--teal-deep);
+    transform: rotate(-45deg);
+  }
+
+  /* ---------- WHY US ---------- */
+  .why {
+    background: linear-gradient(180deg, var(--sand) 0%, #fbf8f1 100%);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+  .why-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    gap: 64px;
+    align-items: center;
+  }
+  .why-points { display: grid; gap: 18px; }
+  .why-point {
+    display: grid;
+    grid-template-columns: 56px 1fr;
+    gap: 18px;
+    padding: 20px 22px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    transition: transform .2s ease, box-shadow .2s ease;
+  }
+  .why-point:hover { transform: translateX(4px); box-shadow: var(--shadow-md); }
+  .why-point .num {
+    width: 48px; height: 48px;
+    background: var(--navy);
+    color: #fff;
+    border-radius: 14px;
+    display: grid; place-items: center;
+    font-family: var(--font-display);
+    font-size: 18px;
+  }
+  .why-point h4 { font-size: 18px; margin-bottom: 6px; }
+  .why-point p { color: var(--ink-soft); font-size: 14.5px; }
+
+  .why-visual {
+    position: relative;
+    aspect-ratio: 1 / 1.05;
+    border-radius: var(--radius-xl);
+    background:
+      radial-gradient(circle at 30% 30%, rgba(44,138,135,.18), transparent 60%),
+      linear-gradient(160deg, var(--navy), var(--slate));
+    overflow: hidden;
+    color: #fff;
+    padding: 38px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: var(--shadow-lg);
+    isolation: isolate; /* keep decorative arcs clipped inside */
+  }
+  .why-visual .badge {
+    align-self: flex-start;
+    background: rgba(255,255,255,.08);
+    border: 1px solid rgba(255,255,255,.16);
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-size: 12px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+  }
+  .why-visual .big {
+    font-family: var(--font-display);
+    font-size: clamp(34px, 4vw, 50px);
+    line-height: 1.1;
+  }
+  .why-visual .big em { color: var(--copper-bright); font-style: italic; }
+  .why-visual .stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    border-top: 1px solid rgba(255,255,255,.12);
+    padding-top: 20px;
+  }
+  .why-visual .stats div .n {
+    font-family: var(--font-display);
+    font-size: 26px;
+    color: #fff;
+  }
+  .why-visual .stats div .l {
+    font-size: 12px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: #b1c0dd;
+  }
+  .why-visual .arc {
+    position: absolute;
+    right: -60px; top: -60px;
+    width: 220px; height: 220px;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,.1);
+  }
+  .why-visual .arc.b { width: 320px; height: 320px; right: -110px; top: -110px; }
+
+  /* ---------- PROCESS ---------- */
+  .process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    position: relative;
+  }
+  .process-line {
+    position: absolute;
+    top: 32px; left: 8%; right: 8%;
+    height: 1px;
+    background: repeating-linear-gradient(90deg, var(--line) 0 6px, transparent 6px 14px);
+    z-index: 0;
+  }
+  .step {
+    position: relative;
+    z-index: 1;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    padding: 26px 22px;
+    text-align: left;
+  }
+  .step .num {
+    width: 56px; height: 56px;
+    background: #fff;
+    border: 1px solid var(--line);
+    color: var(--copper);
+    border-radius: 50%;
+    display: grid; place-items: center;
+    font-family: var(--font-display);
+    font-size: 20px;
+    margin-bottom: 16px;
+    box-shadow: var(--shadow-sm);
+  }
+  .step h4 { font-size: 18px; margin-bottom: 6px; }
+  .step p { color: var(--ink-soft); font-size: 14.5px; }
+
+  /* ---------- SERVICE AREA ---------- */
+  .area-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 60px;
+    align-items: center;
+  }
+  .area-cities {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px 22px;
+  }
+  .area-cities li {
+    display: flex; align-items: center; gap: 10px;
+    font-size: 15px;
+    color: var(--ink);
+    padding: 10px 14px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    transition: background .15s ease;
+  }
+  .area-cities li:hover { background: var(--sand-2); }
+  .area-cities li .pin {
+    color: var(--teal);
+  }
+  .area-cities li .pin svg { width: 16px; height: 16px; }
+  .area-cities li.hq {
+    background: var(--navy);
+    color: #fff;
+    border-color: var(--navy);
+  }
+  .area-cities li.hq .pin { color: var(--copper-bright); }
+  .area-cities li.hq .hq-tag {
+    margin-left: auto;
+    font-size: 10px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--copper-bright);
+    border: 1px solid var(--copper-bright);
+    border-radius: 999px;
+    padding: 2px 8px;
+  }
+  .area-visual {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+    background: linear-gradient(160deg, #1c3358, var(--navy));
+    color: #fff;
+    padding: 36px;
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .area-visual svg.map {
+    position: absolute;
+    inset: 0;
+    width: 100%; height: 100%;
+    opacity: .14;
+  }
+  .area-visual .area-stat {
+    position: relative;
+    background: rgba(255,255,255,.08);
+    border: 1px solid rgba(255,255,255,.14);
+    backdrop-filter: blur(6px);
+    border-radius: 18px;
+    padding: 18px 22px;
+    align-self: flex-start;
+  }
+  .area-visual .area-stat .n {
+    font-family: var(--font-display);
+    font-size: 38px;
+    color: #fff;
+    line-height: 1;
+  }
+  .area-visual .area-stat .l {
+    font-size: 12px;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: #b1c0dd;
+    margin-top: 6px;
+  }
+  .area-visual h4 {
+    position: relative;
+    color: #fff;
+    font-size: 28px;
+    max-width: 320px;
+  }
+
+  /* ---------- ABOUT ---------- */
+  .about-wrap { display: grid; grid-template-columns: 1.1fr 1fr; gap: 70px; align-items: center; }
+  .about p { color: var(--ink-soft); font-size: 16.5px; margin-bottom: 14px; }
+  .about-quote {
+    margin-top: 24px;
+    padding: 22px 24px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--copper);
+    border-radius: var(--radius-sm);
+    font-family: var(--font-display);
+    font-size: 18px;
+    color: var(--ink);
+    font-style: italic;
+  }
+  .about-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 28px;
+  }
+  .about-stat {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    padding: 18px 20px;
+  }
+  .about-stat .n {
+    font-family: var(--font-display);
+    font-size: 28px;
+    color: var(--navy);
+  }
+  .about-stat .l {
+    font-size: 12.5px;
+    color: var(--ink-soft);
+    margin-top: 4px;
+  }
+  .about-photo {
+    position: relative;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    aspect-ratio: 4 / 5;
+    background-size: cover;
+    background-position: center;
+    box-shadow: var(--shadow-lg);
+  }
+  .about-photo::after {
+    content: "";
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(15,30,58,0) 40%, rgba(15,30,58,.55) 100%);
+  }
+  .about-photo .floating {
+    position: absolute;
+    background: #fff;
+    border-radius: var(--radius-md);
+    padding: 14px 18px;
+    box-shadow: var(--shadow-md);
+    display: flex; align-items: center; gap: 12px;
+    font-size: 13.5px;
+    z-index: 2;
+  }
+  .about-photo .floating.top-right { top: 24px; right: -10px; }
+  .about-photo .floating.bottom-left { bottom: 24px; left: -10px; }
+  .about-photo .floating .ic {
+    width: 36px; height: 36px; border-radius: 10px;
+    background: var(--teal-soft); color: var(--teal);
+    display: grid; place-items: center;
+  }
+  .about-photo .floating .ic svg { width: 18px; height: 18px; }
+  .about-photo .floating .t { font-weight: 600; color: var(--ink); }
+  .about-photo .floating .s { color: var(--ink-soft); font-size: 12px; }
+  .about-photo .photo-logo {
+    position: absolute;
+    bottom: 26px; left: 26px;
+    background: rgba(255,255,255,.94);
+    backdrop-filter: blur(6px);
+    border-radius: 14px;
+    padding: 14px 18px;
+    z-index: 2;
+  }
+  .about-photo .photo-logo img { width: 130px; height: auto; }
+
+  /* ---------- FAQ ---------- */
+  .faq {
+    background: linear-gradient(180deg, #fbf8f1, var(--sand));
+    border-top: 1px solid var(--line);
+  }
+  .faq-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px 40px;
+  }
+  details.faq-item {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    padding: 4px 22px;
+    transition: box-shadow .2s ease;
+  }
+  details.faq-item[open] { box-shadow: var(--shadow-md); }
+  details.faq-item summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 22px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+  }
+  details.faq-item summary::-webkit-details-marker { display: none; }
+  details.faq-item summary h4 {
+    font-size: 16.5px;
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-weight: 600;
+    line-height: 1.4;
+  }
+  details.faq-item .plus {
+    flex-shrink: 0;
+    width: 32px; height: 32px;
+    border-radius: 50%;
+    background: var(--sand-2);
+    color: var(--navy);
+    display: grid; place-items: center;
+    transition: transform .25s ease, background .2s ease;
+  }
+  details.faq-item[open] .plus { transform: rotate(45deg); background: var(--copper); color: #fff; }
+  details.faq-item .plus svg { width: 16px; height: 16px; }
+  details.faq-item .ans {
+    padding-bottom: 22px;
+    color: var(--ink-soft);
+    font-size: 15px;
+    line-height: 1.65;
+    max-width: 540px;
+  }
+
+  /* ---------- CTA / FORM ---------- */
+  .quote {
+    background: linear-gradient(160deg, var(--navy) 0%, var(--navy-2) 100%);
+    color: #fff;
+    border-radius: var(--radius-xl);
+    margin: 0 auto 100px;
+    max-width: 1180px;
+    overflow: hidden;
+    position: relative;
+  }
+  .quote::before {
+    content: "";
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(700px 360px at 90% 0%, rgba(44,138,135,.2), transparent 60%),
+      radial-gradient(500px 300px at 0% 100%, rgba(201,122,58,.18), transparent 60%);
+    pointer-events: none;
+  }
+  .quote-inner {
+    position: relative;
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 60px;
+    padding: 70px 60px;
+  }
+  .quote h2 { color: #fff; font-size: clamp(30px, 3.4vw, 42px); margin-bottom: 18px; }
+  .quote .quote-lede { color: #c8d2e6; font-size: 17px; margin-bottom: 30px; max-width: 380px; }
+  .contact-row { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; }
+  .contact-row .ic {
+    width: 42px; height: 42px; border-radius: 12px;
+    background: rgba(255,255,255,.08);
+    border: 1px solid rgba(255,255,255,.14);
+    color: #fff;
+    display: grid; place-items: center;
+  }
+  .contact-row .ic svg { width: 18px; height: 18px; }
+  .contact-row .t { font-size: 12.5px; letter-spacing: .14em; text-transform: uppercase; color: #b1c0dd; }
+  .contact-row .v { font-size: 17px; font-weight: 600; color: #fff; }
+  .contact-row a:hover .v { color: var(--copper-bright); }
+
+  form.quote-form {
+    background: #fff;
+    color: var(--ink);
+    border-radius: var(--radius-lg);
+    padding: 32px;
+    box-shadow: var(--shadow-lg);
+  }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px; }
+  .field { display: flex; flex-direction: column; gap: 6px; }
+  .field.full { grid-column: 1 / -1; }
+  .field label { font-size: 12.5px; font-weight: 600; color: var(--ink); letter-spacing: .04em; }
+  .field input, .field select, .field textarea {
+    border: 1px solid var(--line);
+    background: #fbfaf6;
+    border-radius: 12px;
+    padding: 12px 14px;
+    font-size: 14.5px;
+    font-family: inherit;
+    color: var(--ink);
+    transition: border-color .2s ease, background .2s ease;
+  }
+  .field input:focus, .field select:focus, .field textarea:focus {
+    outline: none;
+    border-color: var(--teal);
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(44,138,135,.14);
+  }
+  .field textarea { resize: vertical; min-height: 110px; }
+  .form-submit { display: flex; justify-content: space-between; align-items: center; margin-top: 6px; gap: 12px; flex-wrap: wrap; }
+  .form-submit .note { font-size: 12.5px; color: var(--ink-soft); }
+
+  /* ---------- FOOTER ---------- */
+  footer {
+    background: var(--navy);
+    color: #c8d2e6;
+    padding: 70px 24px 30px;
+  }
+  .foot-grid {
+    max-width: 1180px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+    gap: 40px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid rgba(255,255,255,.08);
+  }
+  .foot-brand img { height: 64px; margin-bottom: 16px; }
+  .foot-brand p { font-size: 14px; color: #b1c0dd; max-width: 320px; }
+  .foot-col h5 {
+    color: #fff;
+    font-size: 12.5px;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+    font-family: var(--font-sans);
+    font-weight: 600;
+  }
+  .foot-col a, .foot-col li { color: #b1c0dd; font-size: 14.5px; line-height: 2; }
+  .foot-col a:hover { color: #fff; }
+  .legal {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding-top: 24px;
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 13px; color: #8e9bba;
+    flex-wrap: wrap; gap: 10px;
+  }
+
+  /* ---------- BACK TO TOP ---------- */
+  .to-top {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    width: 48px; height: 48px;
+    border-radius: 50%;
+    border: none;
+    background: var(--copper);
+    color: #fff;
+    cursor: pointer;
+    display: grid; place-items: center;
+    box-shadow: 0 10px 24px rgba(201,122,58,.40);
+    opacity: 0;
+    transform: translateY(10px);
+    pointer-events: none;
+    transition: opacity .3s ease, transform .3s ease, background .2s ease, box-shadow .2s ease;
+    z-index: 45;
+  }
+  .to-top.visible { opacity: 1; transform: translateY(0); pointer-events: auto; }
+  .to-top:hover {
+    background: var(--copper-bright);
+    box-shadow: 0 14px 30px rgba(201,122,58,.50);
+    transform: translateY(-3px);
+  }
+  .to-top svg { width: 20px; height: 20px; stroke-width: 2.4; }
+
+  /* ---------- SCROLL PROGRESS ---------- */
+  .progress-bar {
+    position: fixed;
+    top: 0; left: 0;
+    height: 3px;
+    width: 0%;
+    background: linear-gradient(90deg, var(--teal), var(--copper));
+    z-index: 60;
+    transition: width 0.1s ease-out;
+    pointer-events: none;
+  }
+
+  /* ---------- FOCUS STYLES (a11y) ---------- */
+  :focus { outline: none; }
+  :focus-visible {
+    outline: 2px solid var(--copper);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+  .btn:focus-visible, .nav-cta:focus-visible, .more:focus-visible {
+    outline-offset: 4px;
+  }
+
+  /* ---------- ANIMATIONS ---------- */
+  .reveal { opacity: 0; transform: translateY(20px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+
+  @keyframes float-y {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+  .hero-card.c1 { animation: float-y 6s ease-in-out infinite; }
+  .hero-card.c2 { animation: float-y 7s ease-in-out infinite; animation-delay: .8s; }
+  .hero-card.c3 { animation: float-y 8s ease-in-out infinite; animation-delay: 1.4s; }
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width: 980px) {
+    .hero-inner { grid-template-columns: 1fr; padding-top: 56px; padding-bottom: 100px; }
+    /* Stack hero cards vertically on tablet instead of absolute-positioned overlap */
+    .hero-visual {
+      position: static;
+      height: auto;
+      max-width: 100%;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-top: 8px;
+    }
+    .hero-visual .hero-card {
+      position: static;
+      width: 100%;
+      animation: none;
+    }
+    .trust-inner { grid-template-columns: 1fr 1fr; }
+    .services-grid { grid-template-columns: 1fr 1fr; }
+    .industries-grid { grid-template-columns: 1fr 1fr; }
+    .feat-row, .feat-row.reverse { grid-template-columns: 1fr; gap: 30px; direction: ltr; margin-bottom: 70px; }
+    .why-grid { grid-template-columns: 1fr; }
+    .process-grid { grid-template-columns: 1fr 1fr; }
+    .process-line { display: none; }
+    .area-grid { grid-template-columns: 1fr; }
+    .about-wrap { grid-template-columns: 1fr; }
+    .faq-grid { grid-template-columns: 1fr; }
+    .quote-inner { grid-template-columns: 1fr; padding: 50px 32px; }
+    .quote { margin-left: 16px; margin-right: 16px; }
+    .foot-grid { grid-template-columns: 1fr 1fr; }
+    .nav-links { display: none; }
+    .hamburger { display: inline-flex; }
+    .nav-links.open {
+      display: flex;
+      position: absolute; top: 80px; left: 16px; right: 16px;
+      flex-direction: column; align-items: stretch;
+      background: var(--navy-2);
+      padding: 16px;
+      border-radius: 16px;
+      gap: 6px;
+      border: 1px solid rgba(255,255,255,.1);
+    }
+    .nav-links.open a { padding: 12px 14px; border-radius: 10px; }
+    .nav-links.open a:hover { background: rgba(255,255,255,.06); }
+    .nav-links.open .nav-cta { text-align: center; }
+  }
+  @media (max-width: 620px) {
+    section { padding: 80px 0; }
+    .services-grid { grid-template-columns: 1fr; }
+    .industries-grid { grid-template-columns: 1fr; }
+    .area-cities { grid-template-columns: 1fr; }
+    .trust-inner { grid-template-columns: 1fr; }
+    .process-grid { grid-template-columns: 1fr; }
+    .foot-grid { grid-template-columns: 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+    .feat-list { grid-template-columns: 1fr; }
+    .quote-inner { padding: 40px 22px; }
+    form.quote-form { padding: 24px; }
+    .about-photo .floating { display: none; }
+    .about-stats { grid-template-columns: 1fr 1fr; }
+    .not-banner { grid-template-columns: 1fr; gap: 14px; padding: 20px; }
+    .not-banner .btn { width: 100%; justify-content: center; }
+    .hero-inner { padding-left: 18px; padding-right: 18px; }
+    .container { padding: 0 18px; }
+    .hero h1 { font-size: clamp(30px, 9vw, 44px); }
+    .section-title { font-size: clamp(26px, 6.5vw, 36px); }
+    .quote h2 { font-size: clamp(26px, 6.5vw, 36px); }
+    .feat-image .badge { padding: 10px 12px; font-size: 12px; }
+    .feat-image .badge .ic { width: 32px; height: 32px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Scroll progress bar -->
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- Back to top -->
+<button class="to-top" id="toTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<!-- ============ HEADER ============ -->
+<header class="header">
+  <div class="nav">
+    <a href="#top" class="brand" aria-label="Top Notch Commercial Repairs home">
+      <img src="assets/logo-light.svg" alt="Top Notch Commercial Repairs" />
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#services">Services</a>
+      <a href="#industries">Industries</a>
+      <a href="#area">Service Area</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact" class="nav-cta">Service Inquiry</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top" style="padding: 0;">
+  <div class="hero-bg"></div>
+  <div class="hero-inner">
+    <div>
+      <span class="hero-eyebrow"><span class="dot"></span> Langley, British Columbia · BBB Accredited</span>
+      <h1>Commercial repairs<br/>built on <span class="accent">practical</span> craftsmanship.</h1>
+      <p class="lede">From quick touch-ups to involved repairs and renovations — Top Notch covers the full range of commercial work for department stores, grocery chains, restaurants, retail shops, and property managers across the Lower Mainland, under one-year, multi-year, and on-call service contracts. One trusted partner for every site you operate.</p>
+      <div class="cta-row">
+        <a href="#contact" class="btn btn-primary">Become a Service Partner
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <a href="tel:6048072118" class="btn btn-ghost">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          604-807-2118
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-card c1">
+        <div class="label"><span class="pulse"></span> Service Area</div>
+        <div class="stat">Langley + Lower Mainland</div>
+        <div class="sub">Commercial · Retail · Facility</div>
+      </div>
+      <div class="hero-card c2">
+        <div class="label"><span class="pulse" style="background:var(--copper-bright); box-shadow:0 0 0 4px rgba(224,137,74,.25);"></span> Trust</div>
+        <div class="stat">BBB Accredited · A+</div>
+        <div class="sub">Accredited since 2014</div>
+      </div>
+      <div class="hero-card c3">
+        <div class="label"><span class="pulse"></span> Scope</div>
+        <div class="stat">Full-Service Coverage</div>
+        <div class="sub">Repairs · Carpentry · Paint · Flooring · Cleaning</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Skyline silhouette -->
+  <svg class="skyline" viewBox="0 0 1440 100" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path fill="rgba(255,255,255,0.16)"
+          d="M0,100 L0,70 L40,70 L40,50 L80,50 L80,62 L110,62 L110,40 L140,40 L140,55 L170,55 L170,30 L200,30 L200,52 L230,52 L230,18 L260,18 L260,46 L290,46 L290,30 L320,30 L320,58 L360,58 L360,42 L400,42 L400,24 L430,24 L430,48 L470,48 L470,34 L510,34 L510,56 L550,56 L550,28 L590,28 L590,46 L630,46 L630,20 L660,20 L660,40 L700,40 L700,12 L730,12 L730,38 L770,38 L770,50 L810,50 L810,32 L850,32 L850,48 L890,48 L890,18 L930,18 L930,44 L970,44 L970,34 L1010,34 L1010,54 L1050,54 L1050,30 L1090,30 L1090,46 L1130,46 L1130,22 L1170,22 L1170,48 L1210,48 L1210,32 L1250,32 L1250,56 L1290,56 L1290,28 L1330,28 L1330,50 L1370,50 L1370,40 L1410,40 L1410,62 L1440,62 L1440,100 Z"/>
+  </svg>
+</section>
+
+<!-- ============ TRUST STRIP ============ -->
+<div class="container trust">
+  <div class="trust-inner reveal">
+    <div class="trust-item">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s-8-4.5-8-11V5l8-3 8 3v6c0 6.5-8 11-8 11z"/><path d="m9 12 2 2 4-4"/></svg></div>
+      <div><div class="t">BBB Accredited · A+</div><div class="s">Accredited since 2014</div></div>
+    </div>
+    <div class="trust-item">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+      <div><div class="t">Langley Based</div><div class="s">Serving Lower Mainland</div></div>
+    </div>
+    <div class="trust-item">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18"/><path d="M5 21V7l8-4 8 4v14"/><path d="M9 9h1M9 13h1M9 17h1M14 9h1M14 13h1M14 17h1"/></svg></div>
+      <div><div class="t">Commercial Focus</div><div class="s">Retail · Office · Facility</div></div>
+    </div>
+    <div class="trust-item">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+      <div><div class="t">Locally Operated</div><div class="s">Since 1997</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ SERVICES ============ -->
+<section id="services">
+  <div class="container">
+    <span class="section-eyebrow"><span class="bar"></span> What we do</span>
+    <h2 class="section-title reveal">From quick touch-ups to involved repairs &amp; renovations.</h2>
+    <p class="section-lede reveal">Top Notch covers the full range of commercial work — doors, drawers, drywall, displays, paint, flooring, exterior, custom in-store carpentry, and ongoing cleaning — so retail shops, restaurants, department stores, offices, and property managers can run their portfolios on a single trusted partner instead of a dozen.</p>
+
+    <div class="services-grid">
+
+      <article class="service-card reveal">
+        <div class="card-image" style="background-image:url('https://images.unsplash.com/photo-1676311396794-f14881e9daaa?auto=format&fit=crop&w=900&q=80');"><div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div></div>
+        <div class="card-body">
+          <h3>Fixture &amp; Hardware Repairs</h3>
+          <p class="svc-desc">The commercial repairs that keep a busy retail or restaurant space looking sharp — doors and hardware, drawers and cabinets, wall-mounted fittings, store furniture, and finishing work.</p>
+          <ul class="svc-list">
+            <li>Doors, hinges, locks &amp; hardware</li>
+            <li>Drawers, cabinets &amp; built-ins</li>
+            <li>Wall-mounted fixtures &amp; fittings</li>
+            <li>Store furniture &amp; display repair</li>
+            <li>Drywall patches, baseboard &amp; trim</li>
+          </ul>
+          <a href="#contact" class="more">Get Started
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="card-image" style="background-image:url('https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=900&q=80');"><div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2 22 6 7 21 2 22l1-5z"/><path d="m15 5 4 4"/></svg></div></div>
+        <div class="card-body">
+          <h3>Painting &amp; Touch-Ups</h3>
+          <p class="svc-desc">Interior and exterior painting support for offices, retail spaces, strata properties, and commercial buildings — with minimal disruption to operations.</p>
+          <ul class="svc-list">
+            <li>Interior commercial painting</li>
+            <li>Exterior &amp; storefront paint</li>
+            <li>High-traffic wall touch-ups</li>
+            <li>Trim, doors &amp; frames</li>
+            <li>Pre-tenant turnover paint</li>
+          </ul>
+          <a href="#contact" class="more">Get Started
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="card-image" style="background-image:url('https://images.unsplash.com/photo-1581244277943-fe4a9c777189?auto=format&fit=crop&w=900&q=80');"><div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg></div></div>
+        <div class="card-body">
+          <h3>Flooring Repairs</h3>
+          <p class="svc-desc">Floor-covering and flooring repair for commercial and residential spaces — patches, replacements, and transitions that hold up under traffic.</p>
+          <ul class="svc-list">
+            <li>VCT &amp; vinyl tile repairs</li>
+            <li>Laminate replacement</li>
+            <li>Hardwood patching</li>
+            <li>Carpet tile replacement</li>
+            <li>Thresholds &amp; transitions</li>
+          </ul>
+          <a href="#contact" class="more">Get Started
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="card-image" style="background-image:url('https://images.unsplash.com/photo-1633759593085-1eaeb724fc88?auto=format&fit=crop&w=900&q=80');"><div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9 12 3l9 6"/><path d="M5 9v12h14V9"/><path d="M10 21V14h4v7"/></svg></div></div>
+        <div class="card-body">
+          <h3>Exterior Repairs &amp; Weatherproofing</h3>
+          <p class="svc-desc">Exterior repairs that protect the property — siding, trim, doors, weather-sealing, and storefront work that keeps every entry sharp.</p>
+          <ul class="svc-list">
+            <li>Siding repair</li>
+            <li>Trim, fascia &amp; soffit</li>
+            <li>Door &amp; window frame repair</li>
+            <li>Caulking &amp; weatherproofing</li>
+            <li>Storefront &amp; entry repair</li>
+          </ul>
+          <a href="#contact" class="more">Get Started
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="card-image" style="background-image:url('https://images.unsplash.com/photo-1615974679960-414c1c7f08ea?auto=format&fit=crop&w=900&q=80');"><div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h18v6H3z"/><path d="M3 9l3 12h12l3-12"/><path d="M9 13h6"/></svg></div></div>
+        <div class="card-body">
+          <h3>Custom Carpentry &amp; In-Store Fixtures</h3>
+          <p class="svc-desc">Custom commercial carpentry for retail and grocery environments — produce bins, crates, gondola displays, built-in shelving, and the finish-grade wood work that keeps the sales floor looking right.</p>
+          <ul class="svc-list">
+            <li>Custom produce &amp; merchandise bins</li>
+            <li>Crates &amp; display units</li>
+            <li>Built-in shelving &amp; cabinets</li>
+            <li>Counters, partitions &amp; dividers</li>
+            <li>Furniture &amp; fixture rebuilds</li>
+          </ul>
+          <a href="#contact" class="more">Get Started
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="card-image" style="background-image:url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=900&q=80');"><div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div></div>
+        <div class="card-body">
+          <h3>Cleaning &amp; Facility Maintenance</h3>
+          <p class="svc-desc">Scheduled cleaning rounds and on-call facility maintenance for retail shops, restaurants, and commercial properties — one trusted partner handling the running upkeep list across every site.</p>
+          <ul class="svc-list">
+            <li>General cleaning for retail shops</li>
+            <li>Restaurant &amp; café upkeep</li>
+            <li>Multi-location coordination</li>
+            <li>Scheduled property check-ins</li>
+            <li>After-hours work available</li>
+          </ul>
+          <a href="#contact" class="more">Get Started
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- Coverage banner -->
+    <div class="not-banner reveal">
+      <div class="ic">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m9 12 2 2 4-4"/><path d="M12 22s-8-4.5-8-11V5l8-3 8 3v6c0 6.5-8 11-8 11z"/></svg>
+      </div>
+      <div>
+        <div class="t">One trusted partner for the whole portfolio.</div>
+        <div class="s">Top Notch is the single point of contact for the running repair, refresh, carpentry, and cleaning work across every site you operate — bundled into a service contract that scales with your business.</div>
+      </div>
+      <a href="#contact" class="btn btn-outline" style="white-space: nowrap;">Start the conversation</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INDUSTRIES ============ -->
+<section id="industries" class="industries">
+  <div class="container">
+    <span class="section-eyebrow"><span class="bar"></span> Who we work with</span>
+    <h2 class="section-title reveal">Built for commercial customers — big chains and local shops.</h2>
+    <p class="section-lede reveal">Department stores, retail shops, grocery markets, restaurants, cafés, offices, and property managers — the places where customers and revenue depend on a space that looks and runs at full polish, every shift.</p>
+
+    <div class="industries-grid">
+
+      <div class="industry-card reveal" style="background-image:url('https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?auto=format&fit=crop&w=900&q=80');">
+        <span class="tag">Retail</span>
+        <div class="body">
+          <h4>Retail &amp; Department Stores</h4>
+          <p>Storefront repairs, display fixtures, in-store bins, and ongoing turnover work between tenants.</p>
+        </div>
+      </div>
+
+      <div class="industry-card reveal" style="background-image:url('https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80');">
+        <span class="tag">Food Markets</span>
+        <div class="body">
+          <h4>Grocery &amp; Food Markets</h4>
+          <p>Produce bins, crate work, shelving, flooring, and the wear-and-tear repairs that come with high-traffic aisles.</p>
+        </div>
+      </div>
+
+      <div class="industry-card reveal" style="background-image:url('https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=80');">
+        <span class="tag">Office</span>
+        <div class="body">
+          <h4>Offices &amp; Professional Spaces</h4>
+          <p>Drywall, paint, doors, fixtures, and pre-tenant prep for offices, clinics, and professional suites.</p>
+        </div>
+      </div>
+
+      <div class="industry-card reveal" style="background-image:url('https://images.unsplash.com/photo-1531973576160-7125cd663d86?auto=format&fit=crop&w=900&q=80');">
+        <span class="tag">Strata</span>
+        <div class="body">
+          <h4>Strata &amp; Multi-Unit</h4>
+          <p>Common-area painting, exterior repairs, hallway maintenance, and on-call fix lists for property managers.</p>
+        </div>
+      </div>
+
+      <div class="industry-card reveal" style="background-image:url('https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=900&q=80');">
+        <span class="tag">Industrial</span>
+        <div class="body">
+          <h4>Industrial &amp; Warehouse</h4>
+          <p>Loading-bay repairs, exterior upkeep, partition framing, and durable fixes that stand up to heavy use.</p>
+        </div>
+      </div>
+
+      <div class="industry-card reveal" style="background-image:url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80');">
+        <span class="tag">Food Service</span>
+        <div class="body">
+          <h4>Restaurants &amp; Cafés</h4>
+          <p>Front-of-house carpentry, dining-area refreshes, and after-hours scheduling that keeps service uninterrupted.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURED SERVICES (deep dive) ============ -->
+<section class="featured">
+  <div class="container">
+    <span class="section-eyebrow"><span class="bar"></span> Services in detail</span>
+    <h2 class="section-title reveal">Three of our most-requested service areas.</h2>
+    <p class="section-lede reveal">A closer look at the work property managers and business owners call us for most.</p>
+
+    <!-- Row 1: Fixture & Hardware Repairs -->
+    <div class="feat-row">
+      <div class="reveal">
+        <div class="feat-image" style="background-image:url('https://images.unsplash.com/photo-1676311396794-f14881e9daaa?auto=format&fit=crop&w=1200&q=80');">
+          <div class="badge">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+            <div><div class="t">Fixture &amp; Hardware</div><div class="s">Doors · Drawers · Fittings</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="feat-content reveal">
+        <span class="section-eyebrow" style="margin-bottom: 10px;"><span class="bar"></span> 01 · Day-to-day repairs</span>
+        <h3>The full repair list — under one service contract.</h3>
+        <p>A snapped fitting, a stubborn drawer, a loose handle on a back entry, a wobbly display mid-shift, a scuffed wall on a high-traffic aisle. Top Notch is the partner businesses call for commercial repairs that keep a space working — under one contract, across every site, instead of one purchase order per problem.</p>
+        <ul class="feat-list">
+          <li>Doors, hinges, locks &amp; hardware</li>
+          <li>Drawers, cabinets &amp; built-ins</li>
+          <li>Wall-mounted fixtures &amp; fittings</li>
+          <li>Store furniture &amp; display repair</li>
+          <li>Drywall, baseboards &amp; trim</li>
+          <li>Ongoing upkeep &amp; repairs</li>
+        </ul>
+        <a href="#contact" class="btn btn-dark">Discuss a repair list
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Row 2: Custom Carpentry & In-Store Fixtures (reverse) -->
+    <div class="feat-row reverse">
+      <div class="reveal">
+        <div class="feat-image" style="background-image:url('https://images.unsplash.com/photo-1615974679960-414c1c7f08ea?auto=format&fit=crop&w=1200&q=80');">
+          <div class="badge">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3h18v6H3zM3 9l3 12h12l3-12M9 13h6"/></svg></div>
+            <div><div class="t">Custom Carpentry</div><div class="s">Bins · Crates · Displays</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="feat-content reveal">
+        <span class="section-eyebrow" style="margin-bottom: 10px;"><span class="bar"></span> 02 · In-store fixtures</span>
+        <h3>Custom bins, crates, and display fixtures for retail and grocery spaces.</h3>
+        <p>This is the carpentry side of the business: produce bins, merchandise crates, gondola fillers, custom display units, and the built-in shelving that grocery markets and department stores need to keep merchandising clean. Built to match the store, sized to fit the aisle, finished to last.</p>
+        <ul class="feat-list">
+          <li>Custom produce &amp; merchandise bins</li>
+          <li>Display units &amp; gondolas</li>
+          <li>Built-in shelving &amp; cabinets</li>
+          <li>Counters &amp; service stations</li>
+          <li>Wall partitions &amp; dividers</li>
+          <li>Furniture &amp; fixture rebuilds</li>
+        </ul>
+        <a href="#contact" class="btn btn-dark">Talk about a custom build
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Row 3: Cleaning & Ongoing Maintenance -->
+    <div class="feat-row">
+      <div class="reveal">
+        <div class="feat-image" style="background-image:url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1200&q=80');">
+          <div class="badge">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+            <div><div class="t">Cleaning &amp; Upkeep</div><div class="s">Retail · Restaurants · Offices</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="feat-content reveal">
+        <span class="section-eyebrow" style="margin-bottom: 10px;"><span class="bar"></span> 03 · Ongoing partnership</span>
+        <h3>The trusted contact for cleaning, repair, and ongoing facility care.</h3>
+        <p>Most retail shops, restaurants, and offices need a dependable partner who shows up on a schedule, cleans the back-of-house, repairs what's worn, refreshes what needs it, and leaves the space ready for customers — every visit, every site, under one contract.</p>
+        <ul class="feat-list">
+          <li>Scheduled cleaning for retail &amp; restaurants</li>
+          <li>Routine property check-ins</li>
+          <li>Preventive maintenance</li>
+          <li>Multi-location coordination</li>
+          <li>Common-area refresh work</li>
+          <li>After-hours scheduling</li>
+        </ul>
+        <a href="#contact" class="btn btn-dark">Set up a maintenance call
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ WHY US ============ -->
+<section id="why" class="why">
+  <div class="container">
+    <div class="why-grid">
+      <div>
+        <span class="section-eyebrow"><span class="bar"></span> Why Top Notch</span>
+        <h2 class="section-title reveal">A long-running local repair company — modernized for today's commercial needs.</h2>
+        <p class="section-lede reveal">Operating in Langley since 1997, Top Notch has built a reputation for practical, hands-on work. Here's what that looks like in practice.</p>
+
+        <div class="why-points">
+          <div class="why-point reveal">
+            <div class="num">01</div>
+            <div>
+              <h4>Practical Repair Support</h4>
+              <p>Hands-on repair and maintenance built for real-world property needs — no templates, no upsells, no scope creep.</p>
+            </div>
+          </div>
+          <div class="why-point reveal">
+            <div class="num">02</div>
+            <div>
+              <h4>Commercial Focus</h4>
+              <p>We work with businesses, facilities, retail spaces, and property managers across the Lower Mainland day in, day out.</p>
+            </div>
+          </div>
+          <div class="why-point reveal">
+            <div class="num">03</div>
+            <div>
+              <h4>BBB Accredited Since 2014</h4>
+              <p>An A+ rated, BBB accredited local company with a long, public operating history in the community.</p>
+            </div>
+          </div>
+          <div class="why-point reveal">
+            <div class="num">04</div>
+            <div>
+              <h4>Contract-Based, Not Per-Job</h4>
+              <p>Most of our clients are on a one-year, multi-year, or on-call service agreement. Predictable coverage, transparent reporting, one trusted contact.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="why-visual reveal">
+        <div class="arc"></div>
+        <div class="arc b"></div>
+        <span class="badge">Built on trust</span>
+        <div class="big">Reliable repairs.<br/><em>Practical craftsmanship.</em></div>
+        <div class="stats">
+          <div><div class="n">1997</div><div class="l">Operating since</div></div>
+          <div><div class="n">A+</div><div class="l">BBB rating</div></div>
+          <div><div class="n">25+</div><div class="l">Years local</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section id="process">
+  <div class="container">
+    <span class="section-eyebrow"><span class="bar"></span> How a partnership starts</span>
+    <h2 class="section-title reveal">How we set up a service contract.</h2>
+    <p class="section-lede reveal">Top Notch works on ongoing service contracts — typically one-year or multi-year — with retail chains, restaurants, grocery markets, and property managers. Here's how a partnership starts.</p>
+
+    <div class="process-grid">
+      <div class="process-line"></div>
+      <div class="step reveal">
+        <div class="num">1</div>
+        <h4>Discovery call</h4>
+        <p>A short conversation to understand your locations, recurring needs, and the kind of issues that come up between trades.</p>
+      </div>
+      <div class="step reveal">
+        <div class="num">2</div>
+        <h4>Tailored agreement</h4>
+        <p>We propose a service contract — one-year, multi-year, or on-call retainer — sized to your scope, cadence, and budget.</p>
+      </div>
+      <div class="step reveal">
+        <div class="num">3</div>
+        <h4>Scheduled + on-call</h4>
+        <p>Regular maintenance and cleaning rounds, plus rapid call-ins when something needs fixing between visits.</p>
+      </div>
+      <div class="step reveal">
+        <div class="num">4</div>
+        <h4>Long-term partnership</h4>
+        <p>Most clients renew. Transparent reporting, predictable coverage, and one trusted contact instead of chasing trades.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICE AREA ============ -->
+<section id="area" style="background: linear-gradient(180deg, #fbf8f1, var(--sand)); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);">
+  <div class="container">
+    <div class="area-grid">
+      <div>
+        <span class="section-eyebrow"><span class="bar"></span> Service area</span>
+        <h2 class="section-title reveal">Headquartered in Langley. Serving the Lower Mainland.</h2>
+        <p class="section-lede reveal" style="margin-bottom: 30px;">Top Notch is locally based in Langley, BC and supports commercial properties across the surrounding Lower Mainland region. If your property is nearby and we haven't listed it, ask — we likely cover it.</p>
+        <ul class="area-cities reveal">
+          <li class="hq"><span class="pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span> Langley <span class="hq-tag">HQ</span></li>
+          <li><span class="pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span> Surrey</li>
+          <li><span class="pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span> Abbotsford</li>
+          <li><span class="pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span> Maple Ridge</li>
+          <li><span class="pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span> Pitt Meadows</li>
+          <li><span class="pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span> Mission</li>
+          <li><span class="pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span> Coquitlam</li>
+          <li><span class="pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span> Port Coquitlam</li>
+          <li><span class="pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span> Burnaby</li>
+          <li><span class="pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span> Aldergrove</li>
+          <li><span class="pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span> Cloverdale</li>
+          <li><span class="pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span> White Rock &amp; Delta</li>
+        </ul>
+      </div>
+
+      <div class="area-visual reveal">
+        <!-- Stylized BC map dots / contour -->
+        <svg class="map" viewBox="0 0 600 460" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs>
+            <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+              <path d="M36 0 L0 0 0 36" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="1"/>
+            </pattern>
+          </defs>
+          <rect width="600" height="460" fill="url(#grid)"/>
+          <!-- Coastline / region shape -->
+          <path d="M30,200 Q90,150 160,170 Q220,180 270,150 Q340,120 410,150 Q480,180 540,200 Q570,240 550,300 Q500,340 420,330 Q340,320 280,350 Q200,380 130,360 Q60,340 30,300 Z"
+                fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.3)" stroke-width="1.5"/>
+          <!-- City dots -->
+          <g fill="#fff">
+            <circle cx="320" cy="240" r="9" fill="#e0894a"/>
+            <circle cx="320" cy="240" r="20" fill="none" stroke="#e0894a" stroke-width="1.5" opacity=".5"/>
+            <circle cx="320" cy="240" r="30" fill="none" stroke="#e0894a" stroke-width="1" opacity=".3"/>
+            <circle cx="270" cy="225" r="4"/>
+            <circle cx="380" cy="220" r="4"/>
+            <circle cx="290" cy="270" r="4"/>
+            <circle cx="350" cy="280" r="4"/>
+            <circle cx="240" cy="200" r="4"/>
+            <circle cx="220" cy="245" r="4"/>
+            <circle cx="410" cy="255" r="4"/>
+            <circle cx="365" cy="195" r="4"/>
+          </g>
+        </svg>
+        <div class="area-stat">
+          <div class="n">12+</div>
+          <div class="l">Cities served</div>
+        </div>
+        <h4>Local enough to call back today. Big enough to handle a multi-site portfolio.</h4>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about">
+  <div class="container about">
+    <div class="about-wrap">
+      <div>
+        <span class="section-eyebrow"><span class="bar"></span> About</span>
+        <h2 class="section-title reveal">A Langley repair company, run by people who answer the phone.</h2>
+        <p class="reveal">Top Notch Commercial Repairs Inc. has been a Langley-based commercial repair and maintenance company since 1997 — a long, public operating history with a practical, hands-on approach to the full scope of work that keeps a commercial space looking and running its best.</p>
+        <p class="reveal">Our model is contract-based. Retail chains, restaurants, department stores, grocery markets, and property managers keep Top Notch on a one-year, multi-year, or on-call retainer so they have one trusted partner across repairs, in-store carpentry, painting, flooring, exterior work, and cleaning — instead of coordinating a different trade for every job. BBB accredited A+ since 2014.</p>
+        <div class="about-quote reveal">"When the building works, the business works. That's why our clients put us on contract."</div>
+        <div class="about-stats reveal">
+          <div class="about-stat"><div class="n">1997</div><div class="l">Locally operating since</div></div>
+          <div class="about-stat"><div class="n">A+</div><div class="l">BBB rating</div></div>
+          <div class="about-stat"><div class="n">12+</div><div class="l">Cities served</div></div>
+        </div>
+        <div class="cta-row reveal" style="margin-top: 30px;">
+          <a href="#contact" class="btn btn-dark">Become a Service Partner
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <a href="tel:6048072118" class="btn btn-outline">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            604-807-2118
+          </a>
+        </div>
+      </div>
+
+      <div class="about-photo reveal" style="background-image:url('https://images.unsplash.com/photo-1646119945537-2a73112f5913?auto=format&fit=crop&w=1100&q=80');">
+        <div class="floating top-right">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s-8-4.5-8-11V5l8-3 8 3v6c0 6.5-8 11-8 11z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <div><div class="t">BBB A+ Accredited</div><div class="s">Since 2014</div></div>
+        </div>
+        <div class="floating bottom-left">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+          <div><div class="t">Locally Owned</div><div class="s">Operating since 1997</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" class="faq">
+  <div class="container">
+    <span class="section-eyebrow"><span class="bar"></span> Frequently asked</span>
+    <h2 class="section-title reveal">Common questions before you call.</h2>
+    <p class="section-lede reveal">The things property managers and business owners ask us most often.</p>
+
+    <div class="faq-grid">
+      <details class="faq-item reveal">
+        <summary>
+          <h4>What kinds of repair work do you handle?</h4>
+          <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></span>
+        </summary>
+        <div class="ans">Commercial repair across doors and hardware, drawers and cabinets, drywall and trim, store furniture and display fixtures, painting and touch-ups, flooring repair, exterior maintenance, custom carpentry (bins, crates, and in-store displays), and ongoing cleaning rounds. One trusted partner — under one service contract — across all your locations.</div>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary>
+          <h4>What areas do you serve?</h4>
+          <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></span>
+        </summary>
+        <div class="ans">Langley is home base. We regularly work across Surrey, Abbotsford, Maple Ridge, Pitt Meadows, Mission, Coquitlam, Port Coquitlam, Burnaby, Aldergrove, Cloverdale, White Rock, and Delta. If you're nearby and not on the list, ask — we likely cover it.</div>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary>
+          <h4>How does pricing and engagement work?</h4>
+          <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></span>
+        </summary>
+        <div class="ans">Most of our work is covered under a service contract — one-year, multi-year, or on-call retainer — sized to your locations, expected service volume, and response needs. We discuss scope and cadence first, then propose terms. Predictable coverage, transparent reporting, no per-incident surprises. One-off projects are possible too, but the model is built around ongoing partnerships.</div>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary>
+          <h4>Are you only available on contract, or do you take one-off jobs?</h4>
+          <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></span>
+        </summary>
+        <div class="ans">Most of our work is contract-based — chains, restaurant groups, and property managers find it easier to keep us on retainer than chase a new contractor for every issue. We do take one-off commercial projects too, but ongoing partnership is the core of how we operate.</div>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary>
+          <h4>Do you work with chains and multi-location businesses?</h4>
+          <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></span>
+        </summary>
+        <div class="ans">Yes — that's most of our work. Top Notch holds service contracts with retail chains, restaurant groups, department stores, and grocery markets, coordinating across multiple Lower Mainland sites and scheduling around your operating hours.</div>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary>
+          <h4>Do you do general cleaning too?</h4>
+          <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></span>
+        </summary>
+        <div class="ans">Yes — scheduled cleaning rounds for retail shops, restaurants, and commercial spaces are part of our facility maintenance service. Most clients prefer to bundle cleaning and the running repair list under one service contract with one trusted partner, rather than manage them separately.</div>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary>
+          <h4>Can you build custom store fixtures and bins?</h4>
+          <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></span>
+        </summary>
+        <div class="ans">Yes. This is one of our most-requested service areas. We build custom produce and merchandise bins, crates, gondolas, display units, partitions, and built-in shelving for retail, grocery, and department store environments.</div>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary>
+          <h4>How quickly will I hear back after I get in touch?</h4>
+          <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></span>
+        </summary>
+        <div class="ans">Usually within one business day. The fastest way to reach us is by phone at 604-807-2118 during business hours; quote-form submissions are returned by phone or email.</div>
+      </details>
+
+      <details class="faq-item reveal">
+        <summary>
+          <h4>Are you BBB accredited?</h4>
+          <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></span>
+        </summary>
+        <div class="ans">Yes. Top Notch Commercial Repairs Inc. has been BBB accredited since 2014, with an A+ rating, and has been operating in Langley since 1997.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUOTE / CONTACT ============ -->
+<section id="contact" style="padding-bottom: 0;">
+  <div class="quote reveal">
+    <div class="quote-inner">
+      <div>
+        <span class="section-eyebrow" style="color:#9adcd9;"><span class="bar" style="background:#9adcd9;"></span> Get in touch</span>
+        <h2>Tell us about your locations.</h2>
+        <p class="quote-lede">Share a few details about your business, your locations, and the kind of recurring work that needs attention. We'll follow up to discuss a service contract that fits.</p>
+
+        <a class="contact-row" href="tel:6048072118">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+          <div><div class="t">Call</div><div class="v">604-807-2118</div></div>
+        </a>
+        <div class="contact-row">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div><div class="t">Location</div><div class="v">Langley, BC</div></div>
+        </div>
+        <div class="contact-row">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+          <div><div class="t">Response</div><div class="v">Usually within one business day</div></div>
+        </div>
+      </div>
+
+      <form class="quote-form" onsubmit="event.preventDefault(); this.querySelector('.success').style.display='flex'; this.querySelector('button[type=submit]').textContent='Sent — thanks!'; this.reset();">
+        <div class="form-row">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required />
+          </div>
+          <div class="field">
+            <label for="company">Company</label>
+            <input id="company" name="company" type="text" placeholder="Property or business" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" placeholder="(604) 555-0000" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="prop">Property type</label>
+            <select id="prop" name="prop">
+              <option>Retail space</option>
+              <option>Office</option>
+              <option>Strata / multi-unit</option>
+              <option>Industrial / warehouse</option>
+              <option>Food market / grocery</option>
+              <option>Restaurant / café</option>
+              <option>Other commercial</option>
+              <option>Residential</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="service">Primary service interest</label>
+            <select id="service" name="service">
+              <option>Fixture &amp; hardware repairs</option>
+              <option>Painting &amp; touch-ups</option>
+              <option>Flooring repairs</option>
+              <option>Exterior repairs</option>
+              <option>Custom carpentry / in-store fixtures</option>
+              <option>General cleaning</option>
+              <option>Full-service maintenance bundle</option>
+              <option>Not sure — please advise</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="locations"># of locations</label>
+            <input id="locations" name="locations" type="text" placeholder="e.g. 1, 5, 20+" />
+          </div>
+          <div class="field">
+            <label for="contract">Engagement type</label>
+            <select id="contract" name="contract">
+              <option>One-year service contract</option>
+              <option>Multi-year service contract</option>
+              <option>On-call retainer</option>
+              <option>Open to recommendation</option>
+              <option>One-off project (not contract)</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field full">
+            <label for="details">Tell us more</label>
+            <textarea id="details" name="details" placeholder="What kind of work typically comes up, how often, and across how many sites. The more context, the faster we can put a tailored service contract together."></textarea>
+          </div>
+        </div>
+        <div class="form-submit">
+          <span class="note">We'll follow up by phone or email within one business day.</span>
+          <button type="submit" class="btn btn-primary">Send Inquiry
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+        <div class="success" style="display:none; margin-top:14px; padding:10px 14px; background:var(--teal-soft); color:var(--teal-deep); border-radius:10px; font-size:13.5px;">Thanks — your inquiry has been logged. Top Notch will be in touch shortly to discuss next steps.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer style="margin-top: 100px;">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <img src="assets/logo-light.svg" alt="Top Notch Commercial Repairs" />
+      <p>Contract-based commercial repair, maintenance, and in-store carpentry for retail shops, restaurants, department stores, offices, and property managers across the Lower Mainland. Locally owned in Langley since 1997. BBB Accredited (A+).</p>
+    </div>
+    <div class="foot-col">
+      <h5>Services</h5>
+      <ul>
+        <li><a href="#services">Fixture &amp; Hardware Repairs</a></li>
+        <li><a href="#services">Painting &amp; Touch-Ups</a></li>
+        <li><a href="#services">Flooring Repairs</a></li>
+        <li><a href="#services">Exterior Repairs</a></li>
+        <li><a href="#services">Custom Carpentry &amp; In-Store Fixtures</a></li>
+        <li><a href="#services">Cleaning &amp; Ongoing Maintenance</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h5>Service Area</h5>
+      <ul>
+        <li>Langley · Surrey</li>
+        <li>Abbotsford · Mission</li>
+        <li>Maple Ridge · Pitt Meadows</li>
+        <li>Coquitlam · Port Coquitlam</li>
+        <li>Burnaby · Aldergrove</li>
+        <li>Cloverdale · White Rock</li>
+        <li>Delta</li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h5>Contact</h5>
+      <ul>
+        <li><a href="tel:6048072118">604-807-2118</a></li>
+        <li>Langley, BC</li>
+        <li>Mon–Fri · By appointment</li>
+        <li><a href="#contact">Service Inquiry</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="legal">
+    <div>© <span id="yr"></span> Top Notch Commercial Repairs Inc. All rights reserved.</div>
+    <div>BBB Accredited · A+ Rated · Langley, British Columbia</div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // Hamburger
+  const ham = document.getElementById('hamburger');
+  const links = document.getElementById('navLinks');
+  ham.addEventListener('click', () => links.classList.toggle('open'));
+  links.addEventListener('click', e => { if (e.target.tagName === 'A') links.classList.remove('open'); });
+
+  // Reveal on scroll
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(en => {
+      if (en.isIntersecting) {
+        en.target.classList.add('in');
+        io.unobserve(en.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // Scroll progress + sticky-header polish + back-to-top
+  const header = document.querySelector('.header');
+  const toTop = document.getElementById('toTop');
+  const progressBar = document.getElementById('progressBar');
+  function onScroll() {
+    const y = window.scrollY;
+    const docH = document.documentElement.scrollHeight - window.innerHeight;
+    const pct = docH > 0 ? (y / docH) * 100 : 0;
+    progressBar.style.width = pct + '%';
+    if (y > 40) header.classList.add('scrolled'); else header.classList.remove('scrolled');
+    if (y > 600) toTop.classList.add('visible'); else toTop.classList.remove('visible');
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+</script>
+
+</body>
+</html>
